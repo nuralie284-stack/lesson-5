@@ -1,0 +1,66 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+}
+.calculator{
+  background-color: rgba(240, 240, 240);
+  padding: 20px;
+  max-width: 400px;
+  margin: 0 auto;
+  border: 1px solid black;
+  box-shadow: 0 2px 5px black;
+  border-radius: 4px;
+  margin-top: 50px;
+}
+#ptm{
+  width: 100%;
+  padding: 10px;
+  font-size: 20px;
+  border: none;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3 );
+  border-radius: 5px;
+}
+.buttons{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 10px;
+  margin-top: 20px;
+
+}
+button{
+  padding: 10px;
+  font-size: 20px;
+  border: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  border-radius: 6px;
+  cursor: pointer;
+  
+}
+button:hover{
+ background-color: rgb(178, 207, 11);
+}
+.c{
+  background-color: rgb(207, 43, 43);
+}
+.number, .tochka{
+  background-color: azure;
+  color: rgb(161, 193, 20);
+}
+.barabar{
+  background-color: forestgreen;
+  grid-row: span 3;
+  color: white;
+}
+.operator{
+  background-color: blue;
+  color: white;
+}
+
+
+
+
+
+
+
+
+
